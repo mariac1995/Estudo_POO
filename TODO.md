@@ -1,0 +1,2 @@
+- [x] Adicionar método **str** à classe Fruta em estudos_poo.py para retornar o nome da fruta
+- [x] Testar o código para garantir que o método funcione corretamente
